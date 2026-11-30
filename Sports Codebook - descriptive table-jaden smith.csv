@@ -1,0 +1,13 @@
+Table 1: Descriptive Statistics,,,,,
+,Mean,SD,Min,Max,Description
+Qualitative Variable 2,,,,,Description of Quantitative Variable 1 here
+Quantitative Variable 2,,,,,Description of Quantitative Variable 2 here
+Points Per Game by Contract type,,,,,use the table() function to count the number of players in each contract type and the prop.table() function to calculate the percentage of players in each categor
+Rookie,30,14.41,6.75,28.3,
+Veteran,0,N/A,N/A,N/A,Description of category 2 here
+Two-Way,18.3,5.38,10.2,28.7,Description of last category here (add more rows if more than 3 categories!)
+Contract Type,,,,,"use the mean(), sd(), min(), and max() functions to calculate the average, standard deviation, minimum, and maximum points per game."
+ Rookie,40.50%,,,,Description of category 1 here
+Veteran,0.00%,,,,Description of category 2 here
+Two-Way,59.50%,,,,Description of last category here (add more rows if more than 3 categories!)
+n = SAMPLE SIZE HERE,,,,,

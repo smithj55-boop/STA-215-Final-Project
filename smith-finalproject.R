@@ -1,0 +1,7 @@
+library(readr)
+View(data)
+names(data)
+head(data)
+tail(data)
+str(data)
+summary(data)
