@@ -1,14 +1,17 @@
 # STA-215-Final-Project
-Writing
+
 
 
 
 
 
 STA-215-Final-Project
+
 My replication package for my STA-215 final project. I collected data on NBA players for the 2025–2026 season and analyzed different player characteristics, including age, height, weight, experience, contract type, draft round, and roster status. The goal of the project was to examine the characteristics of NBA players and describe the differences between players based on their contracts and other factors.
+
 Instructions
 To access and utilize the script, open the R file, which contains the code for my project. To access the dataset, open the "data.csv" file.
+
 Data
 The data collected for this project consisted of NBA players from the 2025–2026 season. The dataset includes information about each player's physical characteristics, NBA experience, contract type, draft information, and current roster status. The purpose of the analysis was to describe the players in the dataset and examine the distribution of different player characteristics.
 Operationalization
