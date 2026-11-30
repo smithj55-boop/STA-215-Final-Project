@@ -13,6 +13,7 @@ Instructions
 To access and utilize the script, open the R file, which contains the code for my project. To access the dataset, open the "data.csv" file.
 
 Data
+
 The data collected for this project consisted of NBA players from the 2025–2026 season. The dataset includes information about each player's physical characteristics, NBA experience, contract type, draft information, and current roster status. The purpose of the analysis was to describe the players in the dataset and examine the distribution of different player characteristics.
 Operationalization
 The concept of age was operationalized by recording each player's age in years.
