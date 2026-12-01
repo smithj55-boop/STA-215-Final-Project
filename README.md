@@ -43,3 +43,8 @@ The dataset was reviewed and prepared before conducting the analysis. Missing va
 Player characteristics were recorded using consistent units and categories to make the data easier to analyze. Height was recorded in inches, weight in pounds, and categorical variables were grouped into consistent categories.
 
 The dataset was then imported into R using the readr package and used for the descriptive analysis.
+
+
+Bivariate Analysis
+
+This analysis examines the relationship between NBA players' age and years of experience in the league. I wanted to see if older players tend to have more experience than younger players. I used a scatterplot and correlation to look at the strength and direction of the relationship between these two variables.
