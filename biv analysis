@@ -16,3 +16,37 @@ cor(data$Age, data$Experience, use = "complete.obs")
 
 # Correlation test
 cor.test(data$Age, data$Experience)
+# Create ANOVA model
+anova_model <- aov(points_per_game ~ contract_type, data = dtv)
+
+# Get ANOVA residuals
+anova_resid <- resid(anova_model)
+
+# Histogram of ANOVA residuals
+hist(anova_resid,
+     main = "Histogram of ANOVA Residuals",
+     xlab = "Residuals") 
+
+
+# Linear Regression
+model <- lm(years_experience ~ age, data = dtv)
+
+# Display regression results
+summary(model) 
+
+# Scatterplot with regression line
+plot(dtv$age, dtv$years_experience,
+     main = "Age and NBA Experience",
+     xlab = "Age",
+     ylab = "Years of NBA Experience")
+
+# Histogram of residuals
+hist(resid(model),
+     main = "Histogram of Regression Residuals",
+     xlab = "Residuals")
+
+# Residuals vs. fitted values (equal variance)
+plot(fitted(model), resid(model),
+     main = "Residuals vs Fitted Values",
+     xlab = "Fitted Values",
+     ylab = "Residuals") 
