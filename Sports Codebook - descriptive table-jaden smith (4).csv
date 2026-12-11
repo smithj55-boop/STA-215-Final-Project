@@ -1,0 +1,15 @@
+Table 1: Descriptive Statistics,,,,,
+,Mean,SD,Min,Max,Description
+Qualitative Variable 2,,,,,Description of Quantitative Variable 1 here
+Quantitative Variable 2,,,,,Description of Quantitative Variable 2 here
+Position,,,,,use the table() function to count the number of players in each contract type and the prop.table() function to calculate the percentage of players in each categor
+Point Guard  n=141,10.11,,,,
+Shooting Guard n=124,8.56,,,,Description of category 2 here
+Small Foward n=131,9.3,,,,
+Power Foward n= 133,8.7,,,,
+Center   n=204,8,,,,Description of last category here (add more rows if more than 3 categories!)
+Total n=733,8.89,6.22,0,33.48,"use the mean(), sd(), min(), and max() functions to calculate the average, standard deviation, minimum, and maximum points per game."
+,,,,,Description of category 1 here
+,,,,,Description of category 2 here
+,,,,,Description of last category here (add more rows if more than 3 categories!)
+n =733,,,,,
