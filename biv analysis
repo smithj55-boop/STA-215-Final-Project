@@ -1,52 +1,38 @@
 library(readr)
-View(data)
+data <- read_csv("data.csv")
+
+dim(data)
 names(data)
-head(data)
-tail(data)
-str(data)
 summary(data)
-# Scatterplot
-plot(data$Age, data$Experience,
-     main = "Age and NBA Experience",
-     xlab = "Age",
-     ylab = "Years of NBA Experience")
 
-# Correlation
-cor(data$Age, data$Experience, use = "complete.obs")
+# descriptive statistics table 1
 
-# Correlation test
-cor.test(data$Age, data$Experience)
-# Create ANOVA model
-anova_model <- aov(points_per_game ~ contract_type, data = dtv)
+# Average points per game by contract type 
+mean(data$points_per_game_played)
+max(data$points_per_game_played)
+min(data$points_per_game_played)
+sd(data$points_per_game_played)
 
-# Get ANOVA residuals
-anova_resid <- resid(anova_model)
+# generate proportations 
+table(data$position)
 
-# Histogram of ANOVA residuals
-hist(anova_resid,
-     main = "Histogram of ANOVA Residuals",
-     xlab = "Residuals") 
+#linear regression test
+
+linear_relationship <- lm(points_per_game_played ~ as.factor(position), data = data)
+summary(linear_relationship)
+
+#box plot
+boxplot(data$points_per_game_played ~ data$position)
 
 
-# Linear Regression
-model <- lm(years_experience ~ age, data = dtv)
 
-# Display regression results
-summary(model) 
 
-# Scatterplot with regression line
-plot(dtv$age, dtv$years_experience,
-     main = "Age and NBA Experience",
-     xlab = "Age",
-     ylab = "Years of NBA Experience")
+# Plot 2: Q-Q Plot of Residuals 
+par(mfrow = c(1, 2))  # Set up a 1x2 plotting area 
+qqnorm(residuals(linear_relationship), main = "Q-Q Plot of Residuals") 
+qqline(residuals(linear_relationship), col = "blue")  # Adds a reference line for normality 
 
-# Histogram of residuals
-hist(resid(model),
-     main = "Histogram of Regression Residuals",
-     xlab = "Residuals")
 
-# Residuals vs. fitted values (equal variance)
-plot(fitted(model), resid(model),
-     main = "Residuals vs Fitted Values",
-     xlab = "Fitted Values",
-     ylab = "Residuals") 
+# Plot 1: Histogram of Residuals 
+hist(residuals(linear_relationship), breaks = 10, main = "Histogram of Residuals", 
+     xlab = "Residuals", ylab = "Frequency", border =  "black") 
